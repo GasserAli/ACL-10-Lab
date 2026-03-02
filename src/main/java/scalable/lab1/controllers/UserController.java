@@ -39,5 +39,11 @@ public class UserController {
         return userService.createUser(user);
     }
 
+    @GetMapping("/me")
+    public User getUserProfile(){
+        return new User();
+    }
+    
+
 
 }
